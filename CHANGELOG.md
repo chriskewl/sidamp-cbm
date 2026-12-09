@@ -23,11 +23,11 @@ First public release.
 ## 0.98
 
 - Button cursor modes: SOLID, FLASH 5, FLASH 10, FLASH, BAR.
-- Favourites: * marks songs, F4 toggles favourites / all songs; saved when you leave the screen; the file is
-  removed when the list becomes empty; empty favourites drop back to the playlist with a message.
+- Favorites: * marks songs, F4 toggles favorites / all songs; saved when you leave the screen; the file is
+  removed when the list becomes empty; empty favorites drop back to the playlist with a message.
 - * ADD FAV / REM FAV on Now Playing, Lyrics and Info.
 - Help and About pages: +/- greyed out on the first and last page.
-- Fixed: the drive LED blinking while the favourites file was checked.
+- Fixed: the drive LED blinking while the favorites file was checked.
 
 ## 0.9x (earlier)
 

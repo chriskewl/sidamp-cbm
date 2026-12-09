@@ -27,15 +27,15 @@ SIDAmp 64 runs on a C64, or a C128 in 64 mode (type `GO64` first).
 | + / − | next / previous page |
 | F2 | read the disk again (and switch drives, see Config) |
 | F3 | play a random song |
-| F4 | favourites / all songs |
-| * | add / remove the song as a favourite |
+| F4 | favorites / all songs |
+| * | add / remove the song as a favorite |
 | F5 | help |
 | F6 | about SIDAmp |
 | F7 | Config |
 | F8 | quit |
 | C= + D | debug panel (debug builds) |
 
-Favourites are saved to `SIDAMP.FAV` on the disk when you leave the screen. Removing the last one deletes the
+Favorites are saved to `SIDAMP.FAV` on the disk when you leave the screen. Removing the last one deletes the
 file and returns you to the playlist.
 
 ## Now Playing
@@ -49,7 +49,7 @@ file and returns you to the playlist.
 | R | play mode (see below) |
 | 1 – 9 | speed, 5 = 100% |
 | < / > | back / forward 10 seconds (needs a fast CPU) |
-| * | add / remove favourite |
+| * | add / remove favorite |
 | F1 | lyrics |
 | F2 | play a random song |
 | F3 | song info |
@@ -102,7 +102,7 @@ changes, F7 restores the defaults, ← goes back.
 | `SIDAMP` | the program (load and run this) |
 | `*.OBJ` | SIDAmp's parts, loaded at start-up |
 | `SIDAMP.CFG` | your settings (written by Config) |
-| `SIDAMP.FAV` | your favourites |
+| `SIDAMP.FAV` | your favorites |
 | `SONGTIME` | learned song lengths |
 | `NAME.MUS`, `NAME.STR`, `NAME.WDS` | a song, its stereo part and its lyrics |
 

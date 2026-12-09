@@ -1,4 +1,4 @@
-# The .MUS format and engine behaviour
+# The .MUS format and engine behavior
 
 What SIDAmp's clean-room engine implements. It was written from Compute!'s *Music System* book (the musical
 meaning of each command) and from black-box tests: hand-made songs played on the original player, with every
@@ -68,7 +68,7 @@ Byte 2's low nibble selects the command:
 - **TPS:** positive: `12 × (7 − bits 3-1) + bits 7-4`; negative (bit 0 set): `−(12 × bits 3-1 + 11 − bits 7-4)`.
 - **JIF:** `J = signed(byte 2) × 4 + (byte 1 » 6)`; timer period = base + J × 64 cycles (base 16421 on PAL).
 
-## Engine behaviour
+## Engine behavior
 
 Defaults: TEM 144, UTL 12, attack/decay $20, sustain/release $F5, PNT 4, waveform $40 (pulse), pulse width
 2048, filter register $17 = 8, volume 8. The engine writes all 25 SID registers every frame.

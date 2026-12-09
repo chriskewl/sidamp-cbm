@@ -10,11 +10,11 @@ Things we cut, postponed or might do later. Not a promise; revisit after 1.0.
 ## Features cut or postponed
 - SEARCH SONG DURATIONS (removed in 0.98 for memory).
 - `*` line on the Lyrics & Info help page (no room in 0.98).
-- Removing a favourite in the favourites view could dim the row instead of closing the gap.
+- Removing a favorite in the favorites view could dim the row instead of closing the gap.
 - Missing-SID2 check (left out on purpose).
 
 ## Editions (roadmap)
-- 1.1 cartridge + companion disk; 1.2 IEC / folder edition with full-path favourites;
+- 1.1 cartridge + companion disk; 1.2 IEC / folder edition with full-path favorites;
   1.3 standalone C64U edition (ZIP); 1.4 SIDAmp 128.
 
 ## 0.99 / 1.0 UI follow-ups
