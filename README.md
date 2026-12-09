@@ -1,7 +1,7 @@
 # SIDAmp 64
 
 A stereo player for Commodore 64 CGSC songs (Compute!'s Sidplayer `.MUS`, `.STR` and `.WDS` lyrics), by Chris Kewl.
-Plays the `.MUS` on SID 1 and its `.STR` partner on a second SID, with lyrics, favourites, play modes, an REU
+Plays the `.MUS` on SID 1 and its `.STR` partner on a second SID, with lyrics, favorites, play modes, an REU
 cache and a screen saver. Info and updates: [chriskewl.com](https://chriskewl.com).
 
 SIDAmp uses its own clean-room music engine: written from the published file format and black-box listening
@@ -35,9 +35,11 @@ single script; details will be here then.
 |---|---|
 | [docs/MANUAL.md](docs/MANUAL.md) | how to use SIDAmp: keys, screens, settings, files |
 | [CHANGELOG.md](CHANGELOG.md) | what changed in each version |
-| [docs/MUS_SPEC.md](docs/MUS_SPEC.md) | the `.MUS` format and engine behaviour, as found while writing the clean-room engine |
+| [docs/MUS_SPEC.md](docs/MUS_SPEC.md) | the `.MUS` format and engine behavior, as found while writing the clean-room engine |
+| [docs/SAX-FORMAT.md](docs/SAX-FORMAT.md) | the `.SAX` single-file song format (draft): music parts, lyrics, tags, timing, pictures |
+| [samples/](samples/) | sample `.SAX` songs for testing readers and writers |
 | [docs/IDEAS.md](docs/IDEAS.md) | ideas for later versions |
 
-## Licence
+## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE). Songs are not part of this repository.
