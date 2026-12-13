@@ -4,7 +4,7 @@ Three songs in the [.SAX format](../docs/SAX-FORMAT.md), for anyone adding .SAX 
 
 | File | Parts | What it shows |
 | --- | --- | --- |
-| [SIDAMPANTHEM.SAX](SIDAMPANTHEM.SAX) | 2 (stereo) | Every common section: full tags, song length (LN) and music end (ME), lyrics (WD), and a Koala picture (PI) with the album-art crop set to left. |
+| [SIDAMPANTHEM.SAX](SIDAMPANTHEM.SAX) | 2 (stereo) | Every common section: full tags, song length (LN) and music end (ME), lyrics (WD), and a Koala picture (PI) with the album-art crop set to middle. |
 | [JOHNNYBGOODE.SAX](JOHNNYBGOODE.SAX) | 2 (stereo) | A classic 6-voice Sidplayer arrangement with synced lyrics and tags. Arranged by Jerry Roth (DrJ5). |
 | [ROLLCALL8.SAX](ROLLCALL8.SAX) | 8 | A test song for 8 SIDs: one part per SID, plus an MX section placing the parts (1 left, 2 right, 3-4 center, 5 left, 6 right, 7-8 default). |
 
