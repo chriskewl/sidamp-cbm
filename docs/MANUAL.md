@@ -93,7 +93,7 @@ Up/down chooses a setting, left/right changes it, + / − pages. F1 saves `SIDAM
 undoes unsaved changes, F7 restores the defaults, H shows help, ← goes back. The two lines above the keys
 explain the setting you are on.
 
-| Setting | Values (0.99 defaults in bold) | What it does |
+| Setting | Values (defaults in bold) | What it does |
 |---|---|---|
 | 2nd SID address | $D420-$D7E0, $DE00-$DFE0, NONE (**found at start-up**) | where the second SID answers ($DF00-$DFE0 is hidden when an REU is found) |
 | Music drive | **the drive SIDAmp loaded from** | the drive songs are read from |
@@ -101,15 +101,15 @@ explain the setting you are on.
 | Shuffle | **OFF**, ON | play songs in random order |
 | Play mode | **LOOP ALL**, LOOP 1, ALL ONCE, TO END, 1 SONG | see Play modes |
 | Lyrics | OFF, **ON**, AUTO | ON shows lyrics on F1; AUTO opens them when a song starts |
-| Lyric style | HIGHLIGHT, MARKERS, REVERSE | how the line being sung is shown |
+| Lyric style | **HIGHLIGHT**, MARKERS, REVERSE | how the line being sung is shown |
 | Autostart | OFF, 5-120 SEC (**30 SEC**) | play after start-up if no key is pressed |
 | Idle play | **OFF**, 1-10 MIN | start playing when the playlist is left alone |
 | Screen saver | OFF, **LOGO**, SONG, TIME | what the saver shows (TIME needs an Ultimate clock) |
 | Saver delay | 1, **2**, 5, 10 MIN | idle time before the saver starts |
 | Button cursor | SOLID, FLASH 5, FLASH 10, FLASH, **BAR** | how Now Playing marks its cursor |
 | Save song times | OFF, **ON** | keep learned song lengths on disk (`SONGTIME`) |
-| Gapless | OFF, ON | end the song when the music stops, even if the lyrics run longer |
-| Next folder | OFF, ON | when a folder ends, play the next one |
+| Gapless | **OFF**, ON | end the song when the music stops, even if the lyrics run longer |
+| Next folder | **OFF**, ON | when a folder ends, play the next one |
 | Learn song times | RETURN | times every song so the time bars are full (about 30 seconds a song on a stock C64) |
 
 ## Files on the disk
