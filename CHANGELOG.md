@@ -1,3 +1,7 @@
+# Changelog
+
+Dates are the day each build was cut (US Central time). Versions before 1.0 were test builds and were not released.
+
 ## 1.0 (unreleased)
 
 First public release.
