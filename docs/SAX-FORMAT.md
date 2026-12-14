@@ -88,7 +88,7 @@ PT part 1 is the only required section; everything else is optional.
     - A two-digit year is 20xx if that year has already come, otherwise 19xx: "10/10/11" is 2011-10, "(C) '58" is 1958.
     - Halloween = 10, Christmas = 12.
     - The .MUS title card wins over the .WDS.
-    - An SD before 1980 is filled in but flagged, since it is probably the original song's year.
+    - An SD before 1982 (before the C64 came out) is filled in but flagged, since it is probably the original song's year.
     - A typed SD is never overwritten.
 - **Display:** players may show SD any way they like, such as 03/1987 or MARCH 1987.
 
