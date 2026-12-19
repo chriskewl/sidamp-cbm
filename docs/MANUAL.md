@@ -2,7 +2,7 @@
 
 SIDAmp plays CGSC songs from Compute!'s Sidplayer: `.MUS` files, their stereo `.STR` partners and `.WDS`
 lyrics, and `.SAX` files that hold all of a song in one file. Press **H** (or **?**) on any screen for the help
-page for that screen. This manual describes **v1.0 R0**.
+page for that screen. This manual describes **v1.0 R1**.
 
 ## Starting
 

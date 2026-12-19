@@ -7,9 +7,9 @@ lyrics and lyric timing. Info and updates: [chriskewl.com](https://chriskewl.com
 
 ## Download
 
-The current build is **[SIDAmp v1.0 R0](https://github.com/chriskewl/sidamp-cbm/releases/tag/v1.0R0)**, the first
-release candidate for 1.0: disk images (`.d64`, `.d71`, `.d81`), folder images and zips for SD2IEC, Pi1541 and the
-Ultimate's SoftIEC. Start with the tester notes (PDF) on the release page.
+The current build is **[SIDAmp v1.0 R1](https://github.com/chriskewl/sidamp-cbm/releases/tag/v1.0R1)**, the second
+release candidate for 1.0: disk images (`.d64`, `.d71`, `.d81`) and zips for SD2IEC, Pi1541 and the Ultimate's
+SoftIEC. Start with the tester notes (PDF) on the release page.
 
 SIDAmp uses its own clean-room music engine: written from the published file format and black-box listening
 tests, not from the original Compute! code. Its output was checked frame by frame against the original engine.

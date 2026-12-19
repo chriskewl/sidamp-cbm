@@ -6,6 +6,26 @@ Dates are the day each build was cut (US Central time). Versions before 1.0 were
 
 First public release.
 
+## 1.0 R1 (2026-12-18)
+
+Second release candidate: the fixes from R0 testing. See the R1 release for downloads and the tester notes.
+
+- Keyboard view (F3): leaving it no longer stops SIDAmp (BRK AT $036x). Songs without lyrics get a clean footer, a grey F1 LYRICS that does nothing, and the status bar under the time; a song without lyrics followed by one with lyrics switches to the right character set.
+- Running time: songs converted from PAL SIDs (JIF) show the right time (R0 showed about 20% short). Times learned for them in R0 are off and are learned again.
+- C64U / Ultimate: starting from the file browser works with the Software IEC drive on; SIDAmp finds its own folder (up to 3 levels deep). With it off, it says how to start instead.
+- Folders: switching drives keeps your place, and a drive already in a folder shows ← UP. Folder names of 16 characters or more open.
+- NEXT FOLDER: moving on from the Lyrics or keyboard screen lands on a clean Now Playing screen; the playlist comes back after a move under the screen saver; NEXT names the next folder (it said UP), or says NEXT FOLDER at the 3-level limit.
+- Fixed: F8 QUIT TO BASIC froze SIDAmp after lyrics had been shown.
+- Fixed: Config save on the .D81 and .D64 gave error 72 (disk full).
+- Lyrics titles that start with a π, cursor left and space (48 CGSC songs) show clean, without the π and the quotes.
+- The screen saver moves up and down again (it stayed on the top line).
+- C64U / Ultimate: reading the clock no longer touches the song timer's memory.
+- The song area is 11.5K (messages still say 12K): a few songs between 11.5K and 12K need an REU.
+- SIDAmp Studio loads the new timer (TIMER on its loading screen); its QUIT box fits its text.
+- Release packages carry the programs plus SIDAMPANTHEM.SAX and JOHNNYBGOODE.SAX only; no music test disks.
+- About: RELEASE CAND. 1. Testers: James Nagle (Compute!'s Gazette) added; Bosbessen's site PETSCIIPROXY.NL.
+- Docs: format references (SIDPLAY/PSID document by LaLa and Peter Weighill) in MUS_SPEC; SAX-FORMAT reserves the TY (music type) section for format version 2; IDEAS has the .SAX v2 plan.
+
 ## 1.0 R0 (2026-12-13)
 
 First release candidate, for wide testing. See the R0 release for downloads and known issues.

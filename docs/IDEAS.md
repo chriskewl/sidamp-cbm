@@ -35,3 +35,13 @@ Things we cut, postponed or might do later. Not a promise; revisit after 1.0.
 - Options: (1) move parts of MAIN under the ROMs to grow the buffer to ~20-24K for everyone;
   (2) let the engine fetch song bytes from the REU like 0.98's patch (limit = REU size, slower heavy frames,
   needs a new A/B pass); (3) both. Lyrics (.WDS) use their own 5K buffer and do not count against the 16K.
+
+## .SAX v2 (after 1.0)
+- v1 (now) packages Sidplayer music. v2 keeps the same container and adds: Sidplayer AND a newer, tracker-friendly
+  song type; up to 8 SIDs; proper metadata; a TYPE (TY) section naming the kind of music inside. No TY = Sidplayer,
+  so every v1 file is already a valid v2 file (rule reserved in SAX-FORMAT.md).
+- Don't deviate too far from what made it Sidplayer, but tailor to trackers: "Sidplayer, extended" (instruments by
+  number, an order/pattern list, finer tempo, per-note effects), with trackers coming in through an import tool,
+  so the C64 keeps one engine.
+- **Hard line: every music type must be playable on a Commodore machine.** No type without a Commodore player.
+  Plan a "needs" field (REU, C64U, SID count) so a C64 player can say up front why a file won't play.

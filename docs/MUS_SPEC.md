@@ -11,7 +11,8 @@ A `.MUS` (and its stereo partner `.STR`) is a C64 program file:
 - 2 bytes: load address (ignored by SIDAmp)
 - 6 bytes: lengths of voice 1, 2 and 3 (little-endian)
 - the three voices, one after another; each ends with `01 4F` (HLT)
-- a text block (the credits shown on Now Playing), PETSCII, 0-terminated
+- a text block (the credits shown on Now Playing), PETSCII, 0-terminated (up to 5 lines of up to 32 characters;
+  some files leave out the 0 - SIDAmp reads the credits to the end of the file)
 
 Each voice is a list of 2-byte events. The low two bits of byte 1 select the kind.
 
@@ -92,3 +93,11 @@ Defaults: TEM 144, UTL 12, attack/decay $20, sustain/release $F5, PNT 4, wavefor
 - **Flags:** RNG and SNC are control register bits 2 and 1; 3-O is $18 bit 7; BMP changes the volume by 1.
 - **Phrases:** DEF/CAL with a 4-deep call stack per voice; phrases are shared by all voices of a file.
   HED keeps one slot per voice.
+
+## References
+
+- **SID/PSID (Various SIDPlay / PlaySID Formats)**, document revision 1.2 (March 15, 2004), contributors LaLa and
+  Peter Weighill: <http://unusedino.de/ec64/technical/formats/sidplay.html>. Mostly the PSID/RSID `.SID` header;
+  its "MUS files" section gives the `.MUS`/`.STR` layout above (load address, three voice lengths, voice data
+  ending in HALT `01 4F`, then the credits). PSID `flags` bit 0 marks a `.SID` that carries Sidplayer MUS data
+  with no player of its own.
