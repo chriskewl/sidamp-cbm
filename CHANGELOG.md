@@ -6,6 +6,14 @@ Dates are the day each build was cut (US Central time). Versions before 1.0 were
 
 First public release.
 
+Since R1 (work in progress, tested on the C64U):
+
+- Ultimate mode: Music Drive in Config can be ULTIMATE. SIDAmp then reads music straight from the Ultimate's own storage (USB, SD, FTP) through its command interface, with long folder names and big folders, and keeps favorites and song times there.
+- Favorites in big folders: favorites on other pages are kept when you save on this one, and F4 FAVS lists every favorite in the folder (F4 LIST goes back).
+- Fixed (Ultimate mode): SIDAmp could freeze, or show garbled bars, after playing a run of songs and then pressing F4, saving a favorite or moving to the next folder. Each song's stereo (.STR) place was stored on top of the favorites code.
+- Fixed (Ultimate mode): two waits on the Ultimate's answers could hang: one waited for a reply that sometimes never comes, the other could read the Ultimate's state back before it had taken SIDAmp's acknowledgment (at 64 MHz).
+- Fixed: an interrupt arriving while the KERNAL was switched out could repeat forever; it is now acknowledged.
+
 ## 1.0 R1 (2026-12-18)
 
 Second release candidate: the fixes from R0 testing. See the R1 release for downloads and the tester notes.
