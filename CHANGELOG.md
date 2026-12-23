@@ -13,6 +13,8 @@ Since R1 (work in progress, tested on the C64U):
 - Fixed (Ultimate mode): SIDAmp could freeze, or show garbled bars, after playing a run of songs and then pressing F4, saving a favorite or moving to the next folder. Each song's stereo (.STR) place was stored on top of the favorites code.
 - Fixed (Ultimate mode): two waits on the Ultimate's answers could hang: one waited for a reply that sometimes never comes, the other could read the Ultimate's state back before it had taken SIDAmp's acknowledgment (at 64 MHz).
 - Fixed: an interrupt arriving while the KERNAL was switched out could repeat forever; it is now acknowledged.
+- Faster (Ultimate mode): folders are read with the turbo on, since nothing goes over the serial bus. Moving to the next folder was taking around 40 seconds with big folders.
+- Fixed: removing a favorite from Now Playing while in the favorites view left a duplicate at the end of the list.
 
 ## 1.0 R1 (2026-12-18)
 
