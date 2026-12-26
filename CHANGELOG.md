@@ -15,6 +15,7 @@ Since R1 (work in progress, tested on the C64U):
 - Fixed: an interrupt arriving while the KERNAL was switched out could repeat forever; it is now acknowledged.
 - Faster (Ultimate mode): folders are read with the turbo on, since nothing goes over the serial bus. Moving to the next folder was taking around 40 seconds with big folders.
 - Fixed: removing a favorite from Now Playing while in the favorites view left a duplicate at the end of the list.
+- Known issue (Ultimate firmware, not SIDAmp): folders on an FTP drive (/ftp/...) stop listing after about 240 entries, both in Ultimate mode and through the Software IEC drive. Seen on C64 Ultimate firmware 1.2.1 and an Ultimate 64-II with 3.16. It's fixed in the firmware's source ([issue #1230](https://github.com/GideonZ/1541ultimate/issues/1230)) and will come with a later firmware. USB isn't affected, so use USB for big folders until then.
 
 ## 1.0 R1 (2026-12-18)
 
