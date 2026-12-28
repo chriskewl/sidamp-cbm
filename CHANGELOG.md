@@ -15,6 +15,15 @@ Since R1 (work in progress, tested on the C64U):
 - Fixed: an interrupt arriving while the KERNAL was switched out could repeat forever; it is now acknowledged.
 - Faster (Ultimate mode): folders are read with the turbo on, since nothing goes over the serial bus. Moving to the next folder was taking around 40 seconds with big folders.
 - Fixed: removing a favorite from Now Playing while in the favorites view left a duplicate at the end of the list.
+- Music Folder (Ultimate mode): C= HOME in the playlist makes the folder you're in the Music Folder, HOME goes back to it, and SIDAmp starts there. It's saved in SIDAMP.INI (`MUSICFOLDER=/Usb1/CGSC/`) and shown in Config under Music Drive. With none set, or if it isn't there, the playlist starts at the Ultimate's list of drives. ← UP also goes above the Music Folder. The Ultimate leaves /ftp out of its list of drives; to use a folder there, type its path in SIDAMP.INI.
+- HOME in the playlist goes to the top folder on every drive.
+- SONG n/N counts the whole folder in big folders (it counted the 60 names on the page).
+- Ultimate mode: songs with long names that shorten to the same 16 characters each get their own name now (the later ones end in 2 to 9), and their stereo and lyrics files stay with them. Before, only the first of them would play.
+- After a start from FTP or another place no drive can reach, saving the settings works without setting up a Software IEC partition (Ultimate's command interface).
+- Fixed: a favorite added just before opening another folder was saved into that folder, over the favorites already there. R1 has this bug too.
+- Fixed: with NEXT FOLDER on, the keyboard and Song Info screens dropped back to Now Playing while the next folder's song loaded, and Song Info came back garbled.
+- Config says to restart SIDAmp after choosing ULTIMATE as the Music Drive.
+- The .cfg for the Ultimate turns on the turbo registers on the Ultimate 64 too (they have another name there).
 - Known issue (Ultimate firmware, not SIDAmp): folders on an FTP drive (/ftp/...) stop listing after about 240 entries, both in Ultimate mode and through the Software IEC drive. Seen on C64 Ultimate firmware 1.2.1 and an Ultimate 64-II with 3.16. It's fixed in the firmware's source ([issue #1230](https://github.com/GideonZ/1541ultimate/issues/1230)) and will come with a later firmware. USB isn't affected, so use USB for big folders until then.
 
 ## 1.0 R1 (2026-12-18)
