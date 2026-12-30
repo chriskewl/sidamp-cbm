@@ -1,0 +1,4 @@
+# GitHub's own "Source code" download of a release leaves these out: the old releases, and the job that publishes
+release/ export-ignore
+.github/ export-ignore
+.gitattributes export-ignore

@@ -1,0 +1,46 @@
+name: Publish Release
+# Runs only when release/publish.txt changes on main. Pushing that file IS publishing.
+on:
+  push:
+    branches: [main]
+    paths: ['release/publish.txt']
+permissions:
+  contents: write
+concurrency: publish-release
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check and publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          stop() { echo "::error::$1"; exit 1; }
+          get() { tr -d '\r' < release/publish.txt | sed -n "s/^$1:[[:space:]]*//p" | head -n 1 | sed 's/[[:space:]]*$//'; }
+          tag=$(get tag); title=$(get title); notes=$(get notes); commit=$(get commit); pre=$(get prerelease)
+          [[ "$tag" =~ ^v[0-9][0-9A-Za-z.]*$ ]] || stop "bad or missing tag"
+          [[ -n "$title" ]] || stop "missing title"
+          [[ "$notes" == release/* && "$notes" != *..* && -f "$notes" ]] || stop "not a file in the release folder: '$notes'"
+          # one line for each download: "file: <md5> <path>"
+          files=()
+          while read -r md5 f; do
+            [[ "$f" == release/* && "$f" != *..* && -f "$f" ]] || stop "not a file in the release folder: '$f'"
+            [[ "$f" =~ \.(zip|cfg|pdf|d64|d71|d81|dnp|crt|txt)$ ]] || stop "not a kind of file we release: '$f'"
+            [[ "$(md5sum < "$f" | cut -d' ' -f1)" == "${md5,,}" ]] || stop "$f does not match its md5"
+            if [[ "$f" == *.zip ]]; then unzip -tq "$f" || stop "$f is damaged"; fi
+            files+=("$f")
+          done < <(tr -d '\r' < release/publish.txt | sed -n 's/^file:[[:space:]]*//p')
+          (( ${#files[@]} > 0 )) || stop "no files listed"
+          [[ "$pre" == yes || "$pre" == no ]] || stop "prerelease must be yes or no"
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || stop "commit must be the full 40-character id"
+          git merge-base --is-ancestor "$commit" HEAD || stop "that commit is not on main"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" > /dev/null; then stop "$tag already exists"; fi
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then stop "$tag already has a release"; fi
+          args=()
+          if [[ "$pre" == yes ]]; then args+=(--prerelease); fi
+          gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" --target "$commit" --title "$title" --notes-file "$notes" "${args[@]}"
