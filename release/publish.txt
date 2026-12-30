@@ -1,0 +1,12 @@
+tag: v1.0R2
+title: SIDAmp v1.0 R2
+commit: c690b1b5500cf60da45251ad0ef3fe0ef0246a58
+notes: release/v1.0R2/notes.md
+file: a7416698287a59c9a8e1da26ae31cbb0 release/v1.0R2/sidamp-cbm-v1.0R2-softiec.zip
+file: 7098b92136e63eb521d7de33c60c596c release/v1.0R2/sidamp-cbm-v1.0R2-iec.zip
+file: 3a3fb9b150ddaa7453d43738410902ad release/v1.0R2/sidamp-cbm-v1.0R2.d81
+file: e090d3cb1e516e56b997fe2497b9aa65 release/v1.0R2/sidamp-cbm-v1.0R2.d64
+file: 6b348df6577cf60502dd1ad1b6467958 release/v1.0R2/sidamp-cbm-v1.0R2.d71
+file: 52d5ec5e24a1e2a1bade014ac5261baf release/v1.0R2/sidamp-cbm-v1.0R2.cfg
+file: 61b680612a263fc16eaab55cfa07c6b5 release/v1.0R2/SIDAmp-v1.0R2-Tester-Notes.pdf
+prerelease: yes
