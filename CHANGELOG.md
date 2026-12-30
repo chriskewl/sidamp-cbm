@@ -6,8 +6,12 @@ Dates are the day each build was cut (US Central time). Versions before 1.0 were
 
 First public release.
 
-Since R1 (work in progress, tested on the C64U):
+## 1.0 R2 (2026-12-30)
 
+Third release candidate: big folders, music straight from the Ultimate's own storage, and fixes. See the R2 release for downloads and the tester notes.
+
+- A-Z index: the letters down the right edge of the playlist show where you are. Type a name to jump to it (A-Z, 0-9 and SPACE; DEL takes one back). On the playlist, letters search now, so help is on F7 only (not H or ?), quit on F8 only, and SPACE doesn't play.
+- Big folders: folders of any size can be browsed, 60 names at a time (R1 stopped at 144). With an REU, going from page to page doesn't read the drive again.
 - Ultimate mode: Music Drive in Config can be ULTIMATE. SIDAmp then reads music straight from the Ultimate's own storage (USB, SD, FTP) through its command interface, with long folder names and big folders, and keeps favorites and song times there.
 - Favorites in big folders: favorites on other pages are kept when you save on this one, and F4 FAVS lists every favorite in the folder (F4 LIST goes back).
 - Fixed (Ultimate mode): SIDAmp could freeze, or show garbled bars, after playing a run of songs and then pressing F4, saving a favorite or moving to the next folder. Each song's stereo (.STR) place was stored on top of the favorites code.
@@ -22,6 +26,10 @@ Since R1 (work in progress, tested on the C64U):
 - After a start from FTP or another place no drive can reach, saving the settings works without setting up a Software IEC partition (Ultimate's command interface).
 - Fixed: a favorite added just before opening another folder was saved into that folder, over the favorites already there. R1 has this bug too.
 - Fixed: with NEXT FOLDER on, the keyboard and Song Info screens dropped back to Now Playing while the next folder's song loaded, and Song Info came back garbled.
+- Lyrics, keyboard and Song Info stay up when NEXT FOLDER moves on to the next folder.
+- Fixed: a screen saver that came up on the playlist stopped the Idle Play countdown.
+- The build date and time are on the start-up screen, in About, on the Logo screen saver and in SIDAmp Studio. About shows the build number too, for bug reports; it no longer has the lightning bolt.
+- Each zip has a README.txt that explains the files.
 - Config says to restart SIDAmp after choosing ULTIMATE as the Music Drive.
 - The .cfg for the Ultimate turns on the turbo registers on the Ultimate 64 too (they have another name there).
 - Known issue (Ultimate firmware, not SIDAmp): folders on an FTP drive (/ftp/...) stop listing after about 240 entries, both in Ultimate mode and through the Software IEC drive. Seen on C64 Ultimate firmware 1.2.1 and an Ultimate 64-II with 3.16. It's fixed in the firmware's source ([issue #1230](https://github.com/GideonZ/1541ultimate/issues/1230)) and will come with a later firmware. USB isn't affected, so use USB for big folders until then.

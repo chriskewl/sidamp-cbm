@@ -7,7 +7,7 @@ lyrics and lyric timing. Info and updates: [chriskewl.com](https://chriskewl.com
 
 ## Download
 
-The current build is **[SIDAmp v1.0 R1](https://github.com/chriskewl/sidamp-cbm/releases/tag/v1.0R1)**, the second
+The current build is **[SIDAmp v1.0 R2](https://github.com/chriskewl/sidamp-cbm/releases/tag/v1.0R2)**, the third
 release candidate for 1.0: disk images (`.d64`, `.d71`, `.d81`) and zips for SD2IEC, Pi1541 and the Ultimate's
 SoftIEC. Start with the tester notes (PDF) on the release page.
 
@@ -29,7 +29,7 @@ RUN
 ```
 
 Put your `.MUS`/`.STR`/`.WDS` or `.SAX` files on the same disk or in folders (or choose another drive in
-Config). Press H on any screen for help, or read the [manual](docs/MANUAL.md). Songs up to 12K play on any C64;
+Config). Press F7 on the playlist, or H on the other screens, for help, or read the [manual](docs/MANUAL.md). Songs up to 12K play on any C64;
 bigger `.MUS`/`.STR` songs play with an REU, up to 32K a part.
 
 ## Building

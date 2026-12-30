@@ -1,8 +1,8 @@
 # SIDAmp manual
 
 SIDAmp plays CGSC songs from Compute!'s Sidplayer: `.MUS` files, their stereo `.STR` partners and `.WDS`
-lyrics, and `.SAX` files that hold all of a song in one file. Press **H** (or **?**) on any screen for the help
-page for that screen. This manual describes **v1.0 R1**.
+lyrics, and `.SAX` files that hold all of a song in one file. Press **F7** on the playlist, or **H** (or
+**?**) on the other screens, for the help page for that screen. This manual describes **v1.0 R2**.
 
 ## Starting
 
@@ -32,18 +32,38 @@ SIDAmp runs on a C64, or a C128 in 64 mode (type `GO64` first).
 | F4 | favorites / all songs |
 | F5 | Config |
 | F6 | about SIDAmp |
-| F7, H, ? | help |
+| F7 | help |
 | F8 | quit |
+| A – Z, 0 – 9, SPACE | find a name: type its first letters. DEL takes one back |
+| HOME | the top folder, or your Music Folder in Ultimate mode |
+| C= HOME | make this folder your Music Folder (Ultimate mode) |
 | * | add / remove the song as a favorite (a red heart marks it) |
 
 Favorites are saved to `SIDAMP.FAV` on the disk when you leave the screen. Removing the last one deletes the
-file and returns you to the playlist.
+file and returns you to the playlist. With an REU, F4 lists every favorite in a big folder, not only the ones on this page.
+
+The letters down the right edge are an A-Z index: the lit ones are on this page.
 
 ### Folders
 
 On drives with folders (SD2IEC, CMD drives, 1581 partitions, the Ultimate's SoftIEC), folders are listed
 first; RETURN opens one and `← UP` goes back. With **Next folder** on (Config), SIDAmp moves on to the next
 folder when a folder's songs run out.
+
+Big folders are shown 60 names at a time; + and − go from page to page. An REU keeps the list, so changing pages
+is quick. The song counter counts the whole folder.
+
+### Ultimate mode
+
+On a C64 Ultimate, Ultimate 64 or Ultimate II+, SIDAmp can read music straight from the Ultimate's own storage (USB,
+SD or FTP) through its command interface. It's much faster than the Software IEC drive, and long names work. It
+needs an REU and the Command Interface turned on in the Ultimate's menu.
+
+1. In Config, set **Music drive** to ULTIMATE, save with F1, then restart SIDAmp.
+2. Open the folder with your music and press C= HOME. That's your Music Folder: SIDAmp starts there, and HOME goes
+   back to it.
+
+FTP folders stop at about 240 names because of a bug in the Ultimate's firmware. Use USB or SD for big folders.
 
 ## Now Playing
 
@@ -96,7 +116,7 @@ explain the setting you are on.
 | Setting | Values (defaults in bold) | What it does |
 |---|---|---|
 | 2nd SID address | $D420-$D7E0, $DE00-$DFE0, NONE (**found at start-up**) | where the second SID answers ($DF00-$DFE0 is hidden when an REU is found) |
-| Music drive | **the drive SIDAmp loaded from** | the drive songs are read from |
+| Music drive | **the drive SIDAmp loaded from**, any drive that answers, ULTIMATE | the drive songs are read from. ULTIMATE needs an REU and a restart; your Music Folder shows below it |
 | Use REU | OFF, **ON** | keep loaded songs in the REU for fast replays; big songs need it |
 | Shuffle | **OFF**, ON | play songs in random order |
 | Play mode | **LOOP ALL**, LOOP 1, ALL ONCE, TO END, 1 SONG | see Play modes |
