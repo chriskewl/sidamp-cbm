@@ -48,6 +48,9 @@ single script; details will be here then.
 | [samples/](samples/) | sample `.SAX` songs for testing readers and writers |
 | [docs/IDEAS.md](docs/IDEAS.md) | ideas for later versions |
 
+Enjoying this? It's free, and it always will be. If you'd like to
+say thanks, you can buy me a cold brew: https://ko-fi.com/chriskewl
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE). Songs are not part of this repository.
